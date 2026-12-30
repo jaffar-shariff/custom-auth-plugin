@@ -1,0 +1,4 @@
+/* Custom Auth Plugin styles */
+.custom-auth-form{max-width:380px;margin:24px auto;padding:24px;border:1px solid #e2e8f0;border-radius:12px;font-family:inherit}
+.custom-auth-form input[type=text],.custom-auth-form input[type=password],.custom-auth-form input[type=email]{width:100%;padding:10px 12px;margin:6px 0 14px;border:1px solid #cbd5e1;border-radius:8px;box-sizing:border-box}
+.custom-auth-form input[type=submit]{width:100%;padding:11px;border:0;border-radius:8px;background:#0f766e;color:#fff;font-weight:600;cursor:pointer}
