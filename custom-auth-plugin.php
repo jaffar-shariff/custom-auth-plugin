@@ -54,7 +54,7 @@ function custom_login_form_shortcode() {
     $html .= '<input type="password" name="password" id="password" placeholder="Enter your password" autocomplete="current-password" required /></p>';
 
     // Add Google reCAPTCHA widget
-    $html .= '<div class="g-recaptcha" data-sitekey="6LeqqvwrAAAAAD2ABOdno8y2DKJuKEWOQ3krRCLn"></div>';
+    $html .= '<div class="g-recaptcha" data-sitekey="6LeTqVQuAAAAAMEPtyABMimKgDBCsmkRqnK1YKbK"></div>';
 
     $html .= '<p><input type="submit" name="custom_login_submit" id="custom-login-submit" value="Login" /></p>';
     $html .= '</form>';
@@ -135,7 +135,7 @@ function custom_registration_form_shortcode() {
     $html .= '<input type="password" name="reg_password" id="reg_password" placeholder="Set a password" autocomplete="new-password" required /></p>';
 
     // Add Google reCAPTCHA widget
-    $html .= '<div class="g-recaptcha" data-sitekey="6LeqqvwrAAAAAD2ABOdno8y2DKJuKEWOQ3krRCLn"></div>';
+    $html .= '<div class="g-recaptcha" data-sitekey="6LeTqVQuAAAAAMEPtyABMimKgDBCsmkRqnK1YKbK"></div>';
 
     $html .= '<p><input type="submit" name="custom_register_submit" id="custom-register-submit" value="Register" /></p>';
     $html .= '</form>';
@@ -272,7 +272,7 @@ function custom_password_reset_shortcode() {
         <?php wp_nonce_field('custom_password_reset_action', 'custom_password_reset_nonce', true, false); ?>
         <p><label for="custom_password_reset_email">Enter your email</label><br />
         <input type="email" name="custom_password_reset_email" id="custom_password_reset_email" placeholder="Enter your email" autocomplete="email" required /></p>
-        <div class="g-recaptcha" data-sitekey="6LeqqvwrAAAAAD2ABOdno8y2DKJuKEWOQ3krRCLn"></div>
+        <div class="g-recaptcha" data-sitekey="6LeTqVQuAAAAAMEPtyABMimKgDBCsmkRqnK1YKbK"></div>
         <p><input type="submit" value="Reset Password" id="custom-password-reset-submit" /></p>
     </form>
     <script>
