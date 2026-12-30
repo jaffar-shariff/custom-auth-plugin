@@ -19,3 +19,9 @@ define('CUSTOM_AUTH_RECAPTCHA_SECRET', 'your-secret-key');
 3. Place the login/registration shortcodes on any page.
 
 Built by [Jaffar Shariff](https://github.com/jaffar-shariff) — WordPress & hosting specialist.
+
+## Shortcodes
+- `[custom_login_form]`
+- `[custom_logout]`
+- `[custom_password_reset]`
+- `[custom_registration_form]`
