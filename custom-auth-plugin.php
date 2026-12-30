@@ -20,7 +20,7 @@ add_action('wp_enqueue_scripts', 'custom_auth_plugin_enqueue_scripts');
 
 // Helper function to verify reCAPTCHA response
 function custom_auth_plugin_verify_recaptcha($response) {
-    $secret_key = '6LeqqvwrAAAAAPvkoTk7iG4Mj0tTUK2aFbx90TU1';  // replace with your real secret key
+    $secret_key = defined('CUSTOM_AUTH_RECAPTCHA_SECRET') ? CUSTOM_AUTH_RECAPTCHA_SECRET : ''; // define in wp-config.php, never commit secrets
     $remote_ip = $_SERVER['REMOTE_ADDR'];
 
     $verify = wp_remote_post('https://www.google.com/recaptcha/api/siteverify', [
